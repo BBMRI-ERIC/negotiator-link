@@ -21,7 +21,7 @@
         <okhttp.version>5.5.1</okhttp.version>
         <jsoup.version>1.23.2</jsoup.version>
         <jackson-databind-nullable.version>0.2.13</jackson-databind-nullable.version>
-        <standardwebhooks.version>1.2.0</standardwebhooks.version>
+        <standardwebhooks.version>1.3.0</standardwebhooks.version>
         <j2html.version>1.6.0</j2html.version>
         <archunit.version>1.5.1</archunit.version>
         <fmt-maven-plugin.version>2.29</fmt-maven-plugin.version>
