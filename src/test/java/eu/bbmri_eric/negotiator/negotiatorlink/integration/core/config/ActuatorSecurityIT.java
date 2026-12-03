@@ -12,7 +12,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.test.web.servlet.MockMvc;
 
 @IntegrationBase
-class ActuatorSecurityTest {
+class ActuatorSecurityIT {
 
   private static final String USER = "test-actuator";
   private static final String PASSWORD = "test-actuator-password";
