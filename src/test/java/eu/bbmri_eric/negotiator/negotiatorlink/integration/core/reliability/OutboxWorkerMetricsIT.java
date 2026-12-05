@@ -9,7 +9,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 
 @IntegrationBase
-class OutboxWorkerMetricsTest {
+class OutboxWorkerMetricsIT {
 
   @Autowired private MeterRegistry meterRegistry;
 

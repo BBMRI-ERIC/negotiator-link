@@ -19,7 +19,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 
 @IntegrationBase
-class MetricsConfigTest {
+class MetricsConfigIT {
 
   @Autowired private MeterRegistry meterRegistry;
   @Autowired private InboxEventRepository inboxEventRepository;
