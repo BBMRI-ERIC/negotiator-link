@@ -7,8 +7,8 @@ We welcome any pull requests that help us grow as open-source software!
 ## Development Environment
 
 Our core developers use the [IntelliJ IDEA](https://www.jetbrains.com/idea/) and UNIX based Operating systems.
-and can therefore be more helpful in debugging any potential problems in your local development
-environment.
+Using the same development environment is therefore recommended, as it will allow our developers to
+provide more effective assistance when troubleshooting potential issues in your local development environment.
 
 ### Running locally
 

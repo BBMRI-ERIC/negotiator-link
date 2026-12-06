@@ -132,7 +132,9 @@ and is never edited per release.
 
 Further documentation lives in [`docs/`](docs/):
 
-- **[deployment.md](docs/deployment.md)** — how to deploy negotiator-link to a real environment.
+- **[deployment.md](docs/deployment.md)** — how to deploy negotiator-link to the production.
+- **[contributing.md](docs/contributing.md)** — how to contribute to the project, including the development environment and conventions.
+- **[integrating-new-platform.md](docs/integrating-new-platform.md)** — how to add support for a new platform.
 - **Initial platform configuration** — the manual setup each platform needs to enable the integration:
   [zammad-init-setup.md](docs/zammad-init-setup.md) (Zammad) and
   [negotiator-init-setup.md](docs/negotiator-init-setup.md) (Negotiator).
