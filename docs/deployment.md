@@ -25,7 +25,7 @@ docker compose version     # Compose v2.x
 git clone <repo-url> /opt/negotiator-link
 cd /opt/negotiator-link
 
-# 2. Create the production config from the template
+# 2. Create the production config from the templates
 cp .env.prod.example .env
 cp organizations.example.yml organizations.yml
 
