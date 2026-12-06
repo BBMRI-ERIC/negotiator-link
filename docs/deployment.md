@@ -15,7 +15,7 @@ docker compose version     # Compose v2.x
 |--------------------------|---|
 | `compose.prod.yml`       | Production Compose: negotiator-link + PostgreSQL only |
 | `.env.prod.example`      | Template for the environment/secrets file |
-| `organizations.prod.yml` | Template for the organization config |
+| `organizations.example.yml` | Template for the organization config |
 | `Dockerfile`             | Multi-stage build (Maven → JRE); reused as-is |
 
 ## 3. First deployment
@@ -25,9 +25,9 @@ docker compose version     # Compose v2.x
 git clone <repo-url> /opt/negotiator-link
 cd /opt/negotiator-link
 
-# 2. Create the production config from the templates
+# 2. Create the production config from the template
 cp .env.prod.example .env
-cp organizations.prod.yml organizations.yml
+cp organizations.example.yml organizations.yml
 
 # 3. Fill in the real values
 vi .env                 # DB_PASSWORD, NEGOTIATOR_ISSUER_URI, client creds, webhook + Helpdesk secrets
@@ -90,7 +90,7 @@ When a new organization wants to start using the integration, no code change or 
 needed — only configuration.
 
 1. **Add the organization to `organizations.yml`.** Append a new organization block following the
-   structure in `organizations.prod.yml` — set its `organizationExternalId`, `ticketStrategy`, the
+   structure in `../organizations.example.yml` — set its `organizationExternalId`, `ticketStrategy`, the
    help-desk `baseUrl`, and reference its credentials via `${...}` placeholders (never hardcode
    secrets).
 2. **Add the organization's secrets to `.env`.** Add the new Negotiator OAuth2 client credentials, Negotiator webhook

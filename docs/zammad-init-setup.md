@@ -15,10 +15,10 @@ Throughout this guide a few placeholders are used:
   negotiator-link's organization config. Example: `bbmri-eric:ID:SE_890` is encoded as
   `bbmri-eric%3AID%3ASE_890`.
 - **`<API token>`** — the Zammad bot API token negotiator-link uses for its outbound API calls. In the
-  organization config, this is the value of `apiToken` field (see template [organizations.prod.yml](../organizations.prod.yml)).
+  organization config, this is the value of the `apiToken` field (see the example [organizations.example.yml](../organizations.example.yml)).
 - **`<callback secret>`** — the shared secret used to verify inbound Zammad callbacks (configured on the webhook
-  as the HMAC SHA1 signature token). In the organization config, this is the value of `callbackSecret` field
-  (see template [organizations.prod.yml](../organizations.prod.yml)).
+  as the HMAC SHA1 signature token). In the organization config, this is the value of the `callbackSecret` field
+  (see the example [organizations.example.yml](../organizations.example.yml)).
 
 ## Step 0 — Complete the Zammad setup wizard (local development only)
 
