@@ -1,9 +1,9 @@
 # Negotiator Link
 
 **Negotiator Link** is a standalone middleware service that
-integrates [BBMRI-ERIC Negotiator](https://github.com/BBMRI-ERIC/negotiator) with external help desk systems. It allows
+integrates [BBMRI-ERIC Negotiator](https://github.com/BBMRI-ERIC/negotiator) with external help desk and similar systems. It allows
 representatives of biobanks to manage access decisions and communicate with researchers from
-within their existing help desk environment, without needing to open the Negotiator application.
+within their existing system, without needing to open the Negotiator application.
 
 The middleware bridges two directions:
 
