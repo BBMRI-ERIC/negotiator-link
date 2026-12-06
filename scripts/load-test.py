@@ -36,6 +36,8 @@ All available options and their descriptions can be seen with:
   python3 scripts/load-test.py --help
 """
 
+from __future__ import annotations
+
 import argparse
 import base64
 import hashlib
