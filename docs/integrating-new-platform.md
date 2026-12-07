@@ -139,8 +139,8 @@ Without these, a missing key won't fail fast at startup.
 ## Step 5 — Configure an organization
 
 Point an organization at the new platform by setting `type: "MY_PLATFORM"` on its entry in the
-org config. The full structure, field-by-field, is documented in the annotated template
-[`organizations.prod.yml`](../organizations.prod.yml), and onboarding steps are in
+org config. The full structure, field-by-field, is documented in the annotated example
+[organizations.example.yml](../organizations.example.yml), and onboarding steps are in
 [deployment.md](deployment.md).
 
 The one platform-specific part is that the `credentials`, `callbackSecret`, and `platformConfig`

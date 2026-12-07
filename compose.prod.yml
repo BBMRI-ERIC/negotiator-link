@@ -10,7 +10,7 @@ name: negotiator-link
 #
 # Configuration is supplied via a `.env` file in this directory (see
 # .env.prod.example) and an `organizations.yml` bind-mounted next to
-# this file (see organizations.prod.yml). Neither must ever be committed.
+# this file (see organizations.example.yml). Neither must ever be committed.
 
 services:
 
