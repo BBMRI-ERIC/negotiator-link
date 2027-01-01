@@ -75,7 +75,7 @@ jobs:
 
       - name: Coverage job summary
         if: ${{ !cancelled() }}
-        uses: cicirello/jacoco-badge-generator@72266185b7ee48a6fd74eaf0238395cc8b14fef8 # v2.12.1
+        uses: cicirello/jacoco-badge-generator@901871ba870b5c091966183330ccc8faf8c0a770 # v2.13.0
         with:
           jacoco-csv-file: target/site/jacoco/jacoco.csv
           on-missing-report: quiet
